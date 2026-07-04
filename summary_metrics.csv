@@ -1,0 +1,101 @@
+framework,step,tokens,cost,latency,query
+AutoGen,full_workflow,1793,0.000672,21.336912631988525,Design biodegradable microneedle patch for painless vaccine delivery in children.
+AutoGen,full_workflow,1706,0.0006389999999999999,23.8194363117218,Optimize organoid culture conditions using AI for personalized cancer drug screening.
+AutoGen,full_workflow,1650,0.0006187499999999999,29.47251868247986,Develop DNA origami nanorobots for targeted drug delivery to brain tumors.
+AutoGen,full_workflow,1647,0.00061725,23.534552097320557,Evaluate liquid biopsy biomarkers for early detection of pancreatic cancer recurrence.
+AutoGen,full_workflow,1890,0.000708,26.350846529006958,Design exosome-based therapeutic delivery system for Alzheimer's disease treatment.
+AutoGen,full_workflow,1698,0.000636,26.0286865234375,Optimize carbon sequestration in agricultural soils using biochar amendments.
+AutoGen,full_workflow,1631,0.0006104999999999999,27.97359609603882,Develop floating solar farms with integrated wave energy converters for coastal regions.
+AutoGen,full_workflow,1910,0.0007162499999999999,28.494702339172363,Design smart grid demand-response systems using federated reinforcement learning.
+AutoGen,full_workflow,1870,0.00070125,33.94642233848572,Evaluate hydrogen storage in metal-organic frameworks for fuel cell vehicles.
+AutoGen,full_workflow,1699,0.00063675,25.970959186553955,Optimize vertical farming LED spectra for maximum crop yield per watt.
+AutoGen,full_workflow,2009,0.000753,28.61874032020569,Design swarm robotics coordination algorithms for disaster debris removal.
+AutoGen,full_workflow,1612,0.0006037499999999999,24.448898792266846,Develop self-healing polymer coatings for corrosion protection in marine environments.
+AutoGen,full_workflow,2115,0.0007927499999999999,31.458969354629517,Optimize 5G network slicing using deep reinforcement learning for autonomous vehicles.
+AutoGen,full_workflow,1761,0.0006592499999999999,33.85609006881714,Design quantum error correction codes for fault-tolerant quantum computing.
+AutoGen,full_workflow,2057,0.0007709999999999999,32.21595764160156,Evaluate edge AI accelerators for real-time industrial anomaly detection.
+AutoGen,full_workflow,1776,0.0006652499999999999,29.007417678833008,Develop federated transfer learning for cross-domain recommendation systems.
+AutoGen,full_workflow,1774,0.0006644999999999998,24.67962384223938,Optimize natural language interfaces for robotic assembly line programming.
+AutoGen,full_workflow,1867,0.00069975,36.83155655860901,Design privacy-preserving smart contract protocols for healthcare claims processing.
+AutoGen,full_workflow,1955,0.0007319999999999998,31.828197717666626,Evaluate stablecoin collateralization mechanisms during extreme market volatility.
+AutoGen,full_workflow,2061,0.0007725,37.0422203540802,Develop algorithmic trading strategies using graph neural networks for arbitrage detection.
+AutoGen,full_workflow,1860,0.0006975,35.95574474334717,Design sustainable aviation fuel production pathways from municipal solid waste.
+AutoGen,full_workflow,1944,0.00072825,27.17201042175293,Optimize last-mile delivery routing using quantum annealing for urban logistics.
+AutoGen,full_workflow,1758,0.0006584999999999999,29.14566469192505,Evaluate brain-computer interfaces for stroke rehabilitation using motor imagery.
+AutoGen,full_workflow,1949,0.0007304999999999999,27.45879626274109,Develop synthetic microbial consortia for plastic degradation in marine environments.
+AutoGen,full_workflow,1707,0.0006397499999999999,27.707727193832397,Design optical neural networks for high-speed image processing applications.
+CrewAI,full_workflow,2609,0.000978,42.83082842826843,Design biodegradable microneedle patch for painless vaccine delivery in children.
+CrewAI,full_workflow,2708,0.0010147499999999998,34.1592743396759,Optimize organoid culture conditions using AI for personalized cancer drug screening.
+CrewAI,full_workflow,2393,0.000897,40.484952211380005,Develop DNA origami nanorobots for targeted drug delivery to brain tumors.
+CrewAI,full_workflow,1829,0.0006847499999999999,28.69619107246399,Evaluate liquid biopsy biomarkers for early detection of pancreatic cancer recurrence.
+CrewAI,full_workflow,2376,0.0008902499999999999,34.990095376968384,Design exosome-based therapeutic delivery system for Alzheimer's disease treatment.
+CrewAI,full_workflow,2534,0.0009502499999999999,34.174816608428955,Optimize carbon sequestration in agricultural soils using biochar amendments.
+CrewAI,full_workflow,2494,0.0009344999999999998,34.02975678443909,Develop floating solar farms with integrated wave energy converters for coastal regions.
+CrewAI,full_workflow,2694,0.0010095,39.758960247039795,Design smart grid demand-response systems using federated reinforcement learning.
+CrewAI,full_workflow,2563,0.0009599999999999999,41.04756450653076,Evaluate hydrogen storage in metal-organic frameworks for fuel cell vehicles.
+CrewAI,full_workflow,2978,0.00111675,43.38065457344055,Optimize vertical farming LED spectra for maximum crop yield per watt.
+CrewAI,full_workflow,2679,0.0010035,34.16612386703491,Design swarm robotics coordination algorithms for disaster debris removal.
+CrewAI,full_workflow,2465,0.0009239999999999999,31.09532070159912,Develop self-healing polymer coatings for corrosion protection in marine environments.
+CrewAI,full_workflow,2636,0.0009884999999999998,44.92525506019592,Optimize 5G network slicing using deep reinforcement learning for autonomous vehicles.
+CrewAI,full_workflow,2590,0.0009705,36.44036555290222,Design quantum error correction codes for fault-tolerant quantum computing.
+CrewAI,full_workflow,2566,0.0009622499999999998,42.99843621253967,Evaluate edge AI accelerators for real-time industrial anomaly detection.
+CrewAI,full_workflow,2388,0.00089475,40.33726954460144,Develop federated transfer learning for cross-domain recommendation systems.
+CrewAI,full_workflow,2254,0.0008445,28.54676651954651,Optimize natural language interfaces for robotic assembly line programming.
+CrewAI,full_workflow,2723,0.0010199999999999999,38.08209538459778,Design privacy-preserving smart contract protocols for healthcare claims processing.
+CrewAI,full_workflow,2392,0.0008962499999999999,34.00796151161194,Evaluate stablecoin collateralization mechanisms during extreme market volatility.
+CrewAI,full_workflow,2579,0.0009667499999999999,50.297208070755005,Develop algorithmic trading strategies using graph neural networks for arbitrage detection.
+CrewAI,full_workflow,2484,0.0009314999999999998,37.681243896484375,Design sustainable aviation fuel production pathways from municipal solid waste.
+CrewAI,full_workflow,2299,0.00086175,30.218820571899414,Optimize last-mile delivery routing using quantum annealing for urban logistics.
+CrewAI,full_workflow,2252,0.0008437499999999999,26.636295080184937,Evaluate brain-computer interfaces for stroke rehabilitation using motor imagery.
+CrewAI,full_workflow,2234,0.00083775,39.15742325782776,Develop synthetic microbial consortia for plastic degradation in marine environments.
+CrewAI,full_workflow,2274,0.0008519999999999999,37.073972940444946,Design optical neural networks for high-speed image processing applications.
+LangGraph,full_workflow,2137,0.00080025,38.1467604637146,Design biodegradable microneedle patch for painless vaccine delivery in children.
+LangGraph,full_workflow,2196,0.0008235,27.310475826263428,Optimize organoid culture conditions using AI for personalized cancer drug screening.
+LangGraph,full_workflow,1922,0.0007199999999999999,29.517062425613403,Develop DNA origami nanorobots for targeted drug delivery to brain tumors.
+LangGraph,full_workflow,1867,0.000699,30.202744245529175,Evaluate liquid biopsy biomarkers for early detection of pancreatic cancer recurrence.
+LangGraph,full_workflow,2029,0.0007604999999999999,33.22914266586304,Design exosome-based therapeutic delivery system for Alzheimer's disease treatment.
+LangGraph,full_workflow,2099,0.0007867499999999999,29.41443681716919,Optimize carbon sequestration in agricultural soils using biochar amendments.
+LangGraph,full_workflow,1966,0.0007365,29.633333206176758,Develop floating solar farms with integrated wave energy converters for coastal regions.
+LangGraph,full_workflow,2023,0.0007582499999999999,29.231087923049927,Design smart grid demand-response systems using federated reinforcement learning.
+LangGraph,full_workflow,1988,0.00074475,32.63836455345154,Evaluate hydrogen storage in metal-organic frameworks for fuel cell vehicles.
+LangGraph,full_workflow,2233,0.0008362499999999999,31.549192905426025,Optimize vertical farming LED spectra for maximum crop yield per watt.
+LangGraph,full_workflow,2072,0.00077625,35.152539014816284,Design swarm robotics coordination algorithms for disaster debris removal.
+LangGraph,full_workflow,1918,0.0007185,26.264625787734985,Develop self-healing polymer coatings for corrosion protection in marine environments.
+LangGraph,full_workflow,2188,0.0008197500000000001,30.183703899383545,Optimize 5G network slicing using deep reinforcement learning for autonomous vehicles.
+LangGraph,full_workflow,1935,0.00072525,31.57526731491089,Design quantum error correction codes for fault-tolerant quantum computing.
+LangGraph,full_workflow,1990,0.0007455,28.780851125717163,Evaluate edge AI accelerators for real-time industrial anomaly detection.
+LangGraph,full_workflow,1960,0.0007342499999999999,24.740575313568115,Develop federated transfer learning for cross-domain recommendation systems.
+LangGraph,full_workflow,2087,0.00078225,27.711804151535034,Optimize natural language interfaces for robotic assembly line programming.
+LangGraph,full_workflow,1996,0.0007477499999999999,28.953001022338867,Design privacy-preserving smart contract protocols for healthcare claims processing.
+LangGraph,full_workflow,2386,0.0008939999999999999,36.9558379650116,Evaluate stablecoin collateralization mechanisms during extreme market volatility.
+LangGraph,full_workflow,2271,0.0008504999999999999,28.43281650543213,Develop algorithmic trading strategies using graph neural networks for arbitrage detection.
+LangGraph,full_workflow,1845,0.0006915,31.499022245407104,Design sustainable aviation fuel production pathways from municipal solid waste.
+LangGraph,full_workflow,2149,0.0008055,26.58843493461609,Optimize last-mile delivery routing using quantum annealing for urban logistics.
+LangGraph,full_workflow,1679,0.00062925,24.14793562889099,Evaluate brain-computer interfaces for stroke rehabilitation using motor imagery.
+LangGraph,full_workflow,2010,0.000753,25.00076675415039,Develop synthetic microbial consortia for plastic degradation in marine environments.
+LangGraph,full_workflow,1822,0.0006825,24.65715742111206,Design optical neural networks for high-speed image processing applications.
+OpenAI,full_workflow,1733,0.0006495,31.058253526687622,Design biodegradable microneedle patch for painless vaccine delivery in children.
+OpenAI,full_workflow,1610,0.0006037499999999999,23.143574953079224,Optimize organoid culture conditions using AI for personalized cancer drug screening.
+OpenAI,full_workflow,1920,0.00071925,30.806599617004395,Develop DNA origami nanorobots for targeted drug delivery to brain tumors.
+OpenAI,full_workflow,1757,0.0006584999999999999,22.945728302001953,Evaluate liquid biopsy biomarkers for early detection of pancreatic cancer recurrence.
+OpenAI,full_workflow,1920,0.0007192499999999998,33.60403394699097,Design exosome-based therapeutic delivery system for Alzheimer's disease treatment.
+OpenAI,full_workflow,1959,0.0007335,25.121491193771362,Optimize carbon sequestration in agricultural soils using biochar amendments.
+OpenAI,full_workflow,1801,0.0006742499999999999,27.754612684249878,Develop floating solar farms with integrated wave energy converters for coastal regions.
+OpenAI,full_workflow,1903,0.0007132499999999999,24.536592483520508,Design smart grid demand-response systems using federated reinforcement learning.
+OpenAI,full_workflow,1814,0.0006794999999999999,30.585870504379272,Evaluate hydrogen storage in metal-organic frameworks for fuel cell vehicles.
+OpenAI,full_workflow,1904,0.0007132499999999999,24.655177354812622,Optimize vertical farming LED spectra for maximum crop yield per watt.
+OpenAI,full_workflow,2153,0.0008062499999999999,27.605465412139893,Design swarm robotics coordination algorithms for disaster debris removal.
+OpenAI,full_workflow,1454,0.0005444999999999998,20.95086669921875,Develop self-healing polymer coatings for corrosion protection in marine environments.
+OpenAI,full_workflow,1987,0.00074475,26.809932231903076,Optimize 5G network slicing using deep reinforcement learning for autonomous vehicles.
+OpenAI,full_workflow,1769,0.0006622499999999999,27.4524929523468,Design quantum error correction codes for fault-tolerant quantum computing.
+OpenAI,full_workflow,1869,0.0007005,25.833984851837158,Evaluate edge AI accelerators for real-time industrial anomaly detection.
+OpenAI,full_workflow,1752,0.0006569999999999999,26.998203992843628,Develop federated transfer learning for cross-domain recommendation systems.
+OpenAI,full_workflow,2027,0.00075975,33.71152472496033,Optimize natural language interfaces for robotic assembly line programming.
+OpenAI,full_workflow,1983,0.00074325,24.009923696517944,Design privacy-preserving smart contract protocols for healthcare claims processing.
+OpenAI,full_workflow,2138,0.000801,31.410555124282837,Evaluate stablecoin collateralization mechanisms during extreme market volatility.
+OpenAI,full_workflow,1998,0.0007485,23.73770022392273,Develop algorithmic trading strategies using graph neural networks for arbitrage detection.
+OpenAI,full_workflow,1938,0.000726,26.029003620147705,Design sustainable aviation fuel production pathways from municipal solid waste.
+OpenAI,full_workflow,1774,0.0006644999999999999,28.796593189239502,Optimize last-mile delivery routing using quantum annealing for urban logistics.
+OpenAI,full_workflow,1594,0.000597,22.06075620651245,Evaluate brain-computer interfaces for stroke rehabilitation using motor imagery.
+OpenAI,full_workflow,1470,0.0005505,20.093860149383545,Develop synthetic microbial consortia for plastic degradation in marine environments.
+OpenAI,full_workflow,1828,0.0006847499999999999,22.849562883377075,Design optical neural networks for high-speed image processing applications.
