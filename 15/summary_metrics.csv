@@ -1,0 +1,61 @@
+framework,step,tokens,cost,latency,query
+AutoGen,full_workflow,2137,0.000801,30.630178689956665,Optimize PPO reinforcement learning for crypto market-making with impermanent loss minimization.
+AutoGen,full_workflow,1883,0.00070575,27.46306085586548,Automate supply chain financing using blockchain smart contracts for emerging market SMEs.
+AutoGen,full_workflow,1793,0.000672,24.15890407562256,Design knowledge tracing system with sentiment analysis for K-12 math personalization.
+AutoGen,full_workflow,1879,0.00070425,28.387022972106934,Evaluate inoculation strategies against deepfake political videos on social platforms.
+AutoGen,full_workflow,1669,0.0006255,20.165650844573975,Synthesize productivity paranoia drivers in remote management from 2020-2025 studies.
+AutoGen,full_workflow,1946,0.0007297499999999999,28.438192129135132,Develop LLM transfer learning pipeline for low-resource endangered language preservation.
+AutoGen,full_workflow,1818,0.000681,29.150656938552856,Simulate pedestrian dynamics with agent-based modeling for urban square redesign.
+AutoGen,full_workflow,1746,0.00065475,20.818365335464478,Investigate LLM capacity for generating non-obvious patentable inventions.
+AutoGen,full_workflow,1850,0.0006929999999999999,36.714481592178345,Design prospect theory nudge for gig-economy worker retirement savings.
+AutoGen,full_workflow,1838,0.0006885,34.20233941078186,Deconstruct ESG rating discrepancies between MSCI and Sustainalytics for tech sector.
+AutoGen,full_workflow,2013,0.0007545,26.56326961517334,Analyze geopolitical shifts in shipping corridors with green hydrogen adoption.
+AutoGen,full_workflow,1729,0.0006479999999999999,25.660297393798828,Develop catalytic pyrolysis pathway for PP and PE plastic waste recycling.
+AutoGen,full_workflow,1820,0.0006817499999999998,24.246537446975708,Assess quantum SVM advantages over classical methods for biomedical classification.
+AutoGen,full_workflow,1944,0.00072825,24.495975017547607,Model macroeconomic effects of CBDC on commercial bank liquidity dynamics.
+AutoGen,full_workflow,1803,0.0006757499999999999,32.57388925552368,Design continuous authentication protocols for zero-trust remote workforce security.
+CrewAI,full_workflow,4331,0.00162375,59.40468764305115,Optimize PPO reinforcement learning for crypto market-making with impermanent loss minimization.
+CrewAI,full_workflow,2673,0.0010019999999999999,44.870285749435425,Automate supply chain financing using blockchain smart contracts for emerging market SMEs.
+CrewAI,full_workflow,2304,0.0008632499999999999,33.931694746017456,Design knowledge tracing system with sentiment analysis for K-12 math personalization.
+CrewAI,full_workflow,2168,0.00081225,42.34499645233154,Evaluate inoculation strategies against deepfake political videos on social platforms.
+CrewAI,full_workflow,2126,0.0007972499999999999,29.673351526260376,Synthesize productivity paranoia drivers in remote management from 2020-2025 studies.
+CrewAI,full_workflow,2549,0.0009555,39.78637385368347,Develop LLM transfer learning pipeline for low-resource endangered language preservation.
+CrewAI,full_workflow,2868,0.00107475,50.42887783050537,Simulate pedestrian dynamics with agent-based modeling for urban square redesign.
+CrewAI,full_workflow,2172,0.0008137499999999999,29.853829622268677,Investigate LLM capacity for generating non-obvious patentable inventions.
+CrewAI,full_workflow,2478,0.00092925,40.93537354469299,Design prospect theory nudge for gig-economy worker retirement savings.
+CrewAI,full_workflow,2366,0.0008864999999999999,31.561469554901123,Deconstruct ESG rating discrepancies between MSCI and Sustainalytics for tech sector.
+CrewAI,full_workflow,2539,0.0009517499999999999,36.297706604003906,Analyze geopolitical shifts in shipping corridors with green hydrogen adoption.
+CrewAI,full_workflow,2773,0.0010394999999999998,42.96296525001526,Develop catalytic pyrolysis pathway for PP and PE plastic waste recycling.
+CrewAI,full_workflow,2679,0.0010035,48.252949476242065,Assess quantum SVM advantages over classical methods for biomedical classification.
+CrewAI,full_workflow,3188,0.0011947499999999998,47.11880970001221,Model macroeconomic effects of CBDC on commercial bank liquidity dynamics.
+CrewAI,full_workflow,2746,0.0010297499999999998,37.221978187561035,Design continuous authentication protocols for zero-trust remote workforce security.
+LangGraph,full_workflow,2249,0.0008429999999999998,34.97031331062317,Optimize PPO reinforcement learning for crypto market-making with impermanent loss minimization.
+LangGraph,full_workflow,2450,0.00091875,38.52230381965637,Automate supply chain financing using blockchain smart contracts for emerging market SMEs.
+LangGraph,full_workflow,1850,0.0006937499999999999,28.279014587402344,Design knowledge tracing system with sentiment analysis for K-12 math personalization.
+LangGraph,full_workflow,2209,0.000828,33.67592167854309,Evaluate inoculation strategies against deepfake political videos on social platforms.
+LangGraph,full_workflow,1682,0.0006299999999999999,26.78611660003662,Synthesize productivity paranoia drivers in remote management from 2020-2025 studies.
+LangGraph,full_workflow,2364,0.0008857499999999998,40.66972064971924,Develop LLM transfer learning pipeline for low-resource endangered language preservation.
+LangGraph,full_workflow,1967,0.00073725,37.655099630355835,Simulate pedestrian dynamics with agent-based modeling for urban square redesign.
+LangGraph,full_workflow,1975,0.00074025,33.583821058273315,Investigate LLM capacity for generating non-obvious patentable inventions.
+LangGraph,full_workflow,2395,0.0008977499999999999,38.66956543922424,Design prospect theory nudge for gig-economy worker retirement savings.
+LangGraph,full_workflow,2115,0.0007927499999999999,30.884019136428833,Deconstruct ESG rating discrepancies between MSCI and Sustainalytics for tech sector.
+LangGraph,full_workflow,2277,0.0008534999999999999,32.36403298377991,Analyze geopolitical shifts in shipping corridors with green hydrogen adoption.
+LangGraph,full_workflow,1951,0.0007312499999999999,29.928807020187378,Develop catalytic pyrolysis pathway for PP and PE plastic waste recycling.
+LangGraph,full_workflow,2252,0.0008437499999999999,41.484803199768066,Assess quantum SVM advantages over classical methods for biomedical classification.
+LangGraph,full_workflow,1847,0.0006922499999999999,25.271414756774902,Model macroeconomic effects of CBDC on commercial bank liquidity dynamics.
+LangGraph,full_workflow,2219,0.0008317499999999999,33.62948942184448,Design continuous authentication protocols for zero-trust remote workforce security.
+OpenAI,full_workflow,1744,0.00065325,24.472513675689697,Optimize PPO reinforcement learning for crypto market-making with impermanent loss minimization.
+OpenAI,full_workflow,2385,0.00089325,43.1258590221405,Automate supply chain financing using blockchain smart contracts for emerging market SMEs.
+OpenAI,full_workflow,2019,0.0007567499999999999,35.52878451347351,Design knowledge tracing system with sentiment analysis for K-12 math personalization.
+OpenAI,full_workflow,1886,0.0007064999999999999,41.48908877372742,Evaluate inoculation strategies against deepfake political videos on social platforms.
+OpenAI,full_workflow,2054,0.0007695,30.229472160339355,Synthesize productivity paranoia drivers in remote management from 2020-2025 studies.
+OpenAI,full_workflow,2237,0.00083775,34.17785859107971,Develop LLM transfer learning pipeline for low-resource endangered language preservation.
+OpenAI,full_workflow,1681,0.0006299999999999999,25.165283203125,Simulate pedestrian dynamics with agent-based modeling for urban square redesign.
+OpenAI,full_workflow,1725,0.0006464999999999999,23.484190464019775,Investigate LLM capacity for generating non-obvious patentable inventions.
+OpenAI,full_workflow,2174,0.0008152499999999999,34.85918211936951,Design prospect theory nudge for gig-economy worker retirement savings.
+OpenAI,full_workflow,2022,0.00075825,31.668803215026855,Deconstruct ESG rating discrepancies between MSCI and Sustainalytics for tech sector.
+OpenAI,full_workflow,2000,0.0007499999999999999,36.25432085990906,Analyze geopolitical shifts in shipping corridors with green hydrogen adoption.
+OpenAI,full_workflow,2157,0.0008085,33.41893720626831,Develop catalytic pyrolysis pathway for PP and PE plastic waste recycling.
+OpenAI,full_workflow,2088,0.00078225,41.47807168960571,Assess quantum SVM advantages over classical methods for biomedical classification.
+OpenAI,full_workflow,1944,0.00072825,26.859255075454712,Model macroeconomic effects of CBDC on commercial bank liquidity dynamics.
+OpenAI,full_workflow,2119,0.0007942499999999999,29.517258405685425,Design continuous authentication protocols for zero-trust remote workforce security.

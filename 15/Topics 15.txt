@@ -1,0 +1,15 @@
+TOPIC1=Optimize PPO reinforcement learning for crypto market-making with impermanent loss minimization.
+TOPIC2=Automate supply chain financing using blockchain smart contracts for emerging market SMEs.
+TOPIC3=Design knowledge tracing system with sentiment analysis for K-12 math personalization.
+TOPIC4=Evaluate inoculation strategies against deepfake political videos on social platforms.
+TOPIC5=Synthesize productivity paranoia drivers in remote management from 2020-2025 studies.
+TOPIC6=Develop LLM transfer learning pipeline for low-resource endangered language preservation.
+TOPIC7=Simulate pedestrian dynamics with agent-based modeling for urban square redesign.
+TOPIC8=Investigate LLM capacity for generating non-obvious patentable inventions.
+TOPIC9=Design prospect theory nudge for gig-economy worker retirement savings.
+TOPIC10=Deconstruct ESG rating discrepancies between MSCI and Sustainalytics for tech sector.
+TOPIC11=Analyze geopolitical shifts in shipping corridors with green hydrogen adoption.
+TOPIC12=Develop catalytic pyrolysis pathway for PP and PE plastic waste recycling.
+TOPIC13=Assess quantum SVM advantages over classical methods for biomedical classification.
+TOPIC14=Model macroeconomic effects of CBDC on commercial bank liquidity dynamics.
+TOPIC15=Design continuous authentication protocols for zero-trust remote workforce security.

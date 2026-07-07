@@ -1,0 +1,21 @@
+framework,step,tokens,cost,latency,query
+AutoGen,full_workflow,1857,0.0006959999999999999,25.537692308425903,"Framework Comparison: Compare LangGraph, CrewAI, and AutoGen for building a stateful, multi-agent research assistant."
+AutoGen,full_workflow,1985,0.0007439999999999999,29.461455821990967,"Economic Analysis: Analyze cost-performance tradeoffs of OpenAI, DeepSeek, and Ollama for a standard multi-step agent task."
+AutoGen,full_workflow,1936,0.00072525,27.86989402770996,Governance Audit: Audit a multi-framework agent system for OWASP Agentic Top 10 risks and propose infrastructure-layer controls.
+AutoGen,full_workflow,2172,0.0008137499999999999,37.35471439361572,"Interoperability Solution: Design a unified tool-calling abstraction layer that works across OpenAI Agents SDK, LangGraph, and CrewAI."
+AutoGen,full_workflow,1863,0.0006974999999999999,25.686371088027954,Educational Impact: Evaluate how a multi-framework curriculum (like https://github.com/ed-donner/agents) affects developer framework-agnosticism and production-readiness.
+CrewAI,full_workflow,2385,0.0008939999999999999,31.236615657806396,"Framework Comparison: Compare LangGraph, CrewAI, and AutoGen for building a stateful, multi-agent research assistant."
+CrewAI,full_workflow,2121,0.0007942499999999999,29.312751293182373,"Economic Analysis: Analyze cost-performance tradeoffs of OpenAI, DeepSeek, and Ollama for a standard multi-step agent task."
+CrewAI,full_workflow,2549,0.0009555,33.65409016609192,Governance Audit: Audit a multi-framework agent system for OWASP Agentic Top 10 risks and propose infrastructure-layer controls.
+CrewAI,full_workflow,2189,0.0008197499999999998,30.74605131149292,"Interoperability Solution: Design a unified tool-calling abstraction layer that works across OpenAI Agents SDK, LangGraph, and CrewAI."
+CrewAI,full_workflow,2207,0.0008265,32.64426898956299,Educational Impact: Evaluate how a multi-framework curriculum (like https://github.com/ed-donner/agents) affects developer framework-agnosticism and production-readiness.
+LangGraph,full_workflow,2190,0.0008204999999999998,29.359086513519287,"Framework Comparison: Compare LangGraph, CrewAI, and AutoGen for building a stateful, multi-agent research assistant."
+LangGraph,full_workflow,1999,0.0007485,23.58780574798584,"Economic Analysis: Analyze cost-performance tradeoffs of OpenAI, DeepSeek, and Ollama for a standard multi-step agent task."
+LangGraph,full_workflow,2254,0.0008445,29.294455528259277,Governance Audit: Audit a multi-framework agent system for OWASP Agentic Top 10 risks and propose infrastructure-layer controls.
+LangGraph,full_workflow,2176,0.00081525,27.107360124588013,"Interoperability Solution: Design a unified tool-calling abstraction layer that works across OpenAI Agents SDK, LangGraph, and CrewAI."
+LangGraph,full_workflow,2142,0.0008024999999999998,26.174643516540527,Educational Impact: Evaluate how a multi-framework curriculum (like https://github.com/ed-donner/agents) affects developer framework-agnosticism and production-readiness.
+OpenAI,full_workflow,2221,0.0008317499999999999,33.073694705963135,"Framework Comparison: Compare LangGraph, CrewAI, and AutoGen for building a stateful, multi-agent research assistant."
+OpenAI,full_workflow,2111,0.0007912499999999999,28.97782874107361,"Economic Analysis: Analyze cost-performance tradeoffs of OpenAI, DeepSeek, and Ollama for a standard multi-step agent task."
+OpenAI,full_workflow,1565,0.0005865,23.021198272705078,Governance Audit: Audit a multi-framework agent system for OWASP Agentic Top 10 risks and propose infrastructure-layer controls.
+OpenAI,full_workflow,1919,0.0007185,27.58323621749878,"Interoperability Solution: Design a unified tool-calling abstraction layer that works across OpenAI Agents SDK, LangGraph, and CrewAI."
+OpenAI,full_workflow,1868,0.00069975,27.083221435546875,Educational Impact: Evaluate how a multi-framework curriculum (like https://github.com/ed-donner/agents) affects developer framework-agnosticism and production-readiness.

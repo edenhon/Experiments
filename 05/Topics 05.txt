@@ -1,0 +1,5 @@
+TOPIC1=Framework Comparison: Compare LangGraph, CrewAI, and AutoGen for building a stateful, multi-agent research assistant.
+TOPIC2=Economic Analysis: Analyze cost-performance tradeoffs of OpenAI, DeepSeek, and Ollama for a standard multi-step agent task.
+TOPIC3=Governance Audit: Audit a multi-framework agent system for OWASP Agentic Top 10 risks and propose infrastructure-layer controls.
+TOPIC4=Interoperability Solution: Design a unified tool-calling abstraction layer that works across OpenAI Agents SDK, LangGraph, and CrewAI.
+TOPIC5=Educational Impact: Evaluate how a multi-framework curriculum (like https://github.com/ed-donner/agents) affects developer framework-agnosticism and production-readiness.

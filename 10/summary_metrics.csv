@@ -1,0 +1,41 @@
+framework,step,tokens,cost,latency,query
+AutoGen,full_workflow,2024,0.000759,30.247910022735596,Analyze drug repurposing for SARS-CoV-2 spike protein inhibition using FDA-approved compounds.
+AutoGen,full_workflow,1840,0.00068925,34.80531072616577,Evaluate CNN efficacy in detecting early pancreatic cancer from CT scans.
+AutoGen,full_workflow,1743,0.0006524999999999999,26.487262964248657,Propose federated learning framework for rare disease genomic data sharing.
+AutoGen,full_workflow,1711,0.0006412499999999999,22.527472257614136,Compare liquid vs solid sorbents for industrial-scale direct air capture.
+AutoGen,full_workflow,1736,0.00065025,22.4228675365448,Design agrivoltaic system optimizing grapevine yield and solar output.
+AutoGen,full_workflow,1768,0.000663,27.173601627349854,Model climate-driven migration patterns in Southeast Asia by 2050.
+AutoGen,full_workflow,1525,0.0005715,20.923669576644897,Audit AI resume screener for gender and racial bias mitigation.
+AutoGen,full_workflow,2206,0.0008265,29.491236686706543,Contrast LIME vs SHAP interpretability in credit lending models.
+AutoGen,full_workflow,1887,0.0007064999999999999,27.703725814819336,"Design zero-trust security architecture for 10,000 remote workers."
+AutoGen,full_workflow,1795,0.00067275,27.937402725219727,Model CBDC impact on bank liquidity during negative interest rates.
+CrewAI,full_workflow,2233,0.00083625,30.99354887008667,Analyze drug repurposing for SARS-CoV-2 spike protein inhibition using FDA-approved compounds.
+CrewAI,full_workflow,2005,0.0007507499999999999,27.665489196777344,Evaluate CNN efficacy in detecting early pancreatic cancer from CT scans.
+CrewAI,full_workflow,2096,0.0007859999999999999,29.396735191345215,Propose federated learning framework for rare disease genomic data sharing.
+CrewAI,full_workflow,2293,0.0008594999999999999,45.444939374923706,Compare liquid vs solid sorbents for industrial-scale direct air capture.
+CrewAI,full_workflow,2457,0.0009209999999999999,47.981369972229004,Design agrivoltaic system optimizing grapevine yield and solar output.
+CrewAI,full_workflow,2125,0.0007965,28.58861541748047,Model climate-driven migration patterns in Southeast Asia by 2050.
+CrewAI,full_workflow,2465,0.0009239999999999999,35.82691717147827,Audit AI resume screener for gender and racial bias mitigation.
+CrewAI,full_workflow,2275,0.000852,32.77143955230713,Contrast LIME vs SHAP interpretability in credit lending models.
+CrewAI,full_workflow,2814,0.0010552499999999998,43.64377045631409,"Design zero-trust security architecture for 10,000 remote workers."
+CrewAI,full_workflow,2338,0.0008767499999999999,32.610132455825806,Model CBDC impact on bank liquidity during negative interest rates.
+LangGraph,full_workflow,1625,0.000609,28.694486379623413,Analyze drug repurposing for SARS-CoV-2 spike protein inhibition using FDA-approved compounds.
+LangGraph,full_workflow,1949,0.0007304999999999999,24.764937162399292,Evaluate CNN efficacy in detecting early pancreatic cancer from CT scans.
+LangGraph,full_workflow,2403,0.0009007499999999999,32.25210213661194,Propose federated learning framework for rare disease genomic data sharing.
+LangGraph,full_workflow,1808,0.000678,24.602241039276123,Compare liquid vs solid sorbents for industrial-scale direct air capture.
+LangGraph,full_workflow,2136,0.00080025,26.270575046539307,Design agrivoltaic system optimizing grapevine yield and solar output.
+LangGraph,full_workflow,1746,0.000654,23.879029273986816,Model climate-driven migration patterns in Southeast Asia by 2050.
+LangGraph,full_workflow,2395,0.0008969999999999998,32.12332057952881,Audit AI resume screener for gender and racial bias mitigation.
+LangGraph,full_workflow,1980,0.00074175,36.35879445075989,Contrast LIME vs SHAP interpretability in credit lending models.
+LangGraph,full_workflow,2342,0.0008774999999999998,35.68463110923767,"Design zero-trust security architecture for 10,000 remote workers."
+LangGraph,full_workflow,1963,0.0007357499999999999,27.79241967201233,Model CBDC impact on bank liquidity during negative interest rates.
+OpenAI,full_workflow,1681,0.0006299999999999999,21.724876642227173,Analyze drug repurposing for SARS-CoV-2 spike protein inhibition using FDA-approved compounds.
+OpenAI,full_workflow,1813,0.0006794999999999999,29.407397270202637,Evaluate CNN efficacy in detecting early pancreatic cancer from CT scans.
+OpenAI,full_workflow,1918,0.0007185,30.002593994140625,Propose federated learning framework for rare disease genomic data sharing.
+OpenAI,full_workflow,1804,0.0006764999999999999,26.297548294067383,Compare liquid vs solid sorbents for industrial-scale direct air capture.
+OpenAI,full_workflow,1974,0.00074025,24.352665185928345,Design agrivoltaic system optimizing grapevine yield and solar output.
+OpenAI,full_workflow,2085,0.0007815,43.44794511795044,Model climate-driven migration patterns in Southeast Asia by 2050.
+OpenAI,full_workflow,1529,0.0005729999999999999,24.249610662460327,Audit AI resume screener for gender and racial bias mitigation.
+OpenAI,full_workflow,1931,0.0007230000000000001,25.412502765655518,Contrast LIME vs SHAP interpretability in credit lending models.
+OpenAI,full_workflow,2220,0.0008324999999999999,32.3389458656311,"Design zero-trust security architecture for 10,000 remote workers."
+OpenAI,full_workflow,2052,0.0007694999999999999,27.07861042022705,Model CBDC impact on bank liquidity during negative interest rates.

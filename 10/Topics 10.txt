@@ -1,0 +1,10 @@
+TOPIC1=Analyze drug repurposing for SARS-CoV-2 spike protein inhibition using FDA-approved compounds.
+TOPIC2=Evaluate CNN efficacy in detecting early pancreatic cancer from CT scans.
+TOPIC3=Propose federated learning framework for rare disease genomic data sharing.
+TOPIC4=Compare liquid vs solid sorbents for industrial-scale direct air capture.
+TOPIC5=Design agrivoltaic system optimizing grapevine yield and solar output.
+TOPIC6=Model climate-driven migration patterns in Southeast Asia by 2050.
+TOPIC7=Audit AI resume screener for gender and racial bias mitigation.
+TOPIC8=Contrast LIME vs SHAP interpretability in credit lending models.
+TOPIC9=Design zero-trust security architecture for 10,000 remote workers.
+TOPIC10=Model CBDC impact on bank liquidity during negative interest rates.
