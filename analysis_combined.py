@@ -18,6 +18,10 @@ df = pd.read_csv(file_path)
 # avg_cost
 # avg_latency
 
+# Average coefficient of variation across the three CV metrics
+if all(col in df.columns for col in ["tokens_cv", "cost_cv", "latency_cv"]):
+    df["avg_CV"] = df[["tokens_cv", "cost_cv", "latency_cv"]].mean(axis=1)
+
 frameworks = df["framework"].unique()
 
 # ==========================================
@@ -160,3 +164,39 @@ regression_chart(
     "Average Computational Cost (USD)",
     "Run-count Trend: Runs vs Computational Cost"
 )
+
+# ==========================================
+# 8. Distribution of CV Values Across Frameworks
+# ==========================================
+
+# Use values from the dataframe for the 25-run rows only
+filtered_df = df[df["runs"] == 25].copy()
+cv_data = {
+    fw: filtered_df.loc[filtered_df["framework"] == fw, ["tokens_cv", "cost_cv", "latency_cv"]].values[0].tolist()
+    for fw in filtered_df["framework"].unique()
+}
+
+labels = list(cv_data.keys())
+values = list(cv_data.values())
+
+plt.figure(figsize=(8, 5))
+
+box = plt.boxplot(
+    values,
+    patch_artist=True,
+    showmeans=True
+)
+plt.xticks(range(1, len(labels) + 1), labels)
+
+colors = ["skyblue", "salmon", "lightgreen", "orange"]
+
+for patch, color in zip(box["boxes"], colors):
+    patch.set_facecolor(color)
+
+plt.ylabel("Coefficient of Variation (CV)")
+plt.title("Distribution of CV Values Across Frameworks")
+
+plt.grid(axis="y", linestyle="--", alpha=0.4)
+
+plt.tight_layout()
+plt.savefig("chart8_CV_Distribution.png")
