@@ -80,9 +80,9 @@ for fw in frameworks:
         label=fw
     )
 
-plt.xlabel("Average Token Usage")
-plt.ylabel("Average Cost (USD)")
-plt.title("Cost vs Token Usage Across Frameworks")
+plt.xlabel("Average Computational Token Count")
+plt.ylabel("Average Computational Cost (USD)")
+plt.title("Computational Cost vs Computational Token Count Across Frameworks")
 plt.grid(True)
 plt.legend()
 plt.tight_layout()
@@ -124,8 +124,8 @@ plt.plot(
 )
 
 plt.xlabel("Average Latency (s)")
-plt.ylabel("Average Cost (USD)")
-plt.title("Cost vs Latency Across Frameworks")
+plt.ylabel("Average Computational Cost (USD)")
+plt.title("Computational Cost vs Latency Across Frameworks")
 plt.grid(True)
 plt.legend()
 plt.tight_layout()
@@ -138,7 +138,7 @@ plt.savefig("chart6_Cost_Latency_Comparison.png")
 regression_chart(
     "avg_latency",
     "Latency (s)",
-    "Scalability Trend: Runs vs Latency"
+    "Run-count Trend: Runs vs Latency"
 )
 
 # ==========================================
@@ -147,8 +147,8 @@ regression_chart(
 
 regression_chart(
     "avg_tokens",
-    "Token Usage",
-    "Scalability Trend: Runs vs Tokens"
+    "Average Computational Token Count",
+    "Run-count Trend: Runs vs Computational Token"
 )
 
 # ==========================================
@@ -157,6 +157,6 @@ regression_chart(
 
 regression_chart(
     "avg_cost",
-    "Cost (USD)",
-    "Scalability Trend: Runs vs Cost"
+    "Average Computational Cost (USD)",
+    "Run-count Trend: Runs vs Computational Cost"
 )

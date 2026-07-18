@@ -1,0 +1,2 @@
+# Ignore common Python virtual environment directory names
+.venv/

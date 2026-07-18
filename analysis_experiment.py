@@ -101,9 +101,9 @@ table.to_csv("publication_table.csv", index=False)
 # Tokens
 plt.figure()
 bar_container = plt.bar(table["framework"], table["tokens"])
-plt.title("Average Token Usage by Framework")
+plt.title("Average Computational Token Count by Framework")
 plt.xlabel("Framework")
-plt.ylabel("Tokens")
+plt.ylabel("Computational Tokens")
 plt.grid(axis="y", linestyle="--", alpha=0.5)
 for bar, value in zip(bar_container, table["tokens"]):
     plt.text(bar.get_x() + bar.get_width() / 2, value, f"{value:.2f}", ha="center", va="bottom")
@@ -113,9 +113,9 @@ plt.savefig("chart1_tokens_comparison.png")
 # Cost
 plt.figure()
 bar_container = plt.bar(table["framework"], table["cost"])
-plt.title("Average Cost by Framework (USD)")
+plt.title("Average Computational Cost by Framework (USD)")
 plt.xlabel("Framework")
-plt.ylabel("Cost")
+plt.ylabel("Computational Cost")
 plt.grid(axis="y", linestyle="--", alpha=0.5)
 for bar, value in zip(bar_container, table["cost"]):
     plt.text(bar.get_x() + bar.get_width() / 2, value, f"{value:.6f}", ha="center", va="bottom")
@@ -250,12 +250,12 @@ for idx in pareto:
 # 14. Axes
 # =====================================================
 
-ax.set_xlabel("Average Token")
+ax.set_xlabel("Average Computational Token Count")
 ax.set_ylabel("Average Latency (s)")
-ax.set_zlabel("Average Cost (USD)")
+ax.set_zlabel("Average Computational Cost (USD)")
 
 ax.set_title(
-    "Combined Token, Latency, and Cost Comparison (25 Runs, 4D + Pareto)",
+    "Computational Token, Computational Cost, and Latency Comparison (25 Runs, 4D + Pareto)",
     fontsize=16
 )
 
@@ -270,7 +270,7 @@ cbar = plt.colorbar(
     pad=0.10
 )
 
-cbar.set_label("Normalized Cost")
+cbar.set_label("Normalized Computational Cost")
 
 plt.tight_layout()
 plt.savefig("chart4_Token_Latency_Cost_4D_Pareto.png")
