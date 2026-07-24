@@ -13,8 +13,8 @@ df = pd.read_csv("Normalized_Scores.csv")
 # =====================================================
 
 categories = [
-    "Token",
-    "Cost",
+    "Generated-output Token",
+    "Computational Cost",
     "Latency",
     "Stability",
     "Orchestration",

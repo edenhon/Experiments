@@ -84,9 +84,9 @@ for fw in frameworks:
         label=fw
     )
 
-plt.xlabel("Average Computational Token Count")
+plt.xlabel("Average Generated-output Token Count")
 plt.ylabel("Average Computational Cost (USD)")
-plt.title("Computational Cost vs Computational Token Count Across Frameworks")
+plt.title("Computational Cost vs Generated-output Token Count Across Frameworks")
 plt.grid(True)
 plt.legend()
 plt.tight_layout()
@@ -139,31 +139,31 @@ plt.savefig("chart6_Cost_Latency_Comparison.png")
 # 5. RUNS VS LATENCY
 # ==========================================
 
-regression_chart(
-    "avg_latency",
-    "Latency (s)",
-    "Run-count Trend: Runs vs Latency"
-)
+#regression_chart(
+#    "avg_latency",
+#    "Latency (s)",
+#    "Run-count Trend: Runs vs Latency"
+#)
 
 # ==========================================
 # 6. RUNS VS TOKENS
 # ==========================================
 
-regression_chart(
-    "avg_tokens",
-    "Average Computational Token Count",
-    "Run-count Trend: Runs vs Computational Token"
-)
+#regression_chart(
+#    "avg_tokens",
+#    "Average Generated-output Token Count",
+#    "Run-count Trend: Runs vs Generated-output Tokens"
+#)
 
 # ==========================================
 # 7. RUNS VS COST
 # ==========================================
 
-regression_chart(
-    "avg_cost",
-    "Average Computational Cost (USD)",
-    "Run-count Trend: Runs vs Computational Cost"
-)
+#regression_chart(
+#    "avg_cost",
+#    "Average Computational Cost (USD)",
+#    "Run-count Trend: Runs vs Computational Cost"
+#)
 
 # ==========================================
 # 8. Distribution of CV Values Across Frameworks

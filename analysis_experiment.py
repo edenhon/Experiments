@@ -101,9 +101,9 @@ table.to_csv("publication_table.csv", index=False)
 # Tokens
 plt.figure()
 bar_container = plt.bar(table["framework"], table["tokens"])
-plt.title("Average Computational Token Count by Framework")
+plt.title("Average Generated-output Token Count by Framework")
 plt.xlabel("Framework")
-plt.ylabel("Computational Tokens")
+plt.ylabel("Generated-output Tokens")
 plt.grid(axis="y", linestyle="--", alpha=0.5)
 for bar, value in zip(bar_container, table["tokens"]):
     plt.text(bar.get_x() + bar.get_width() / 2, value, f"{value:.2f}", ha="center", va="bottom")
@@ -250,12 +250,12 @@ for idx in pareto:
 # 14. Axes
 # =====================================================
 
-ax.set_xlabel("Average Computational Token Count")
+ax.set_xlabel("Average Generated-output Token Count")
 ax.set_ylabel("Average Latency (s)")
 ax.set_zlabel("Average Computational Cost (USD)")
 
 ax.set_title(
-    "Computational Token, Computational Cost, and Latency Comparison (25 Runs, 4D + Pareto)",
+    "Generated-output Token, Computational Cost, and Latency Comparison (25 Runs, 4D + Pareto)",
     fontsize=16
 )
 

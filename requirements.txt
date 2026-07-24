@@ -12,7 +12,7 @@ langchain-openai>=0.1.14
 langgraph>=0.1.19
 
 # AutoGen (Multi-agent conversational)
-pyautogen==0.2.28
+pyautogen>=0.2.28
 
 # Data handling & metrics logging
 pandas>=2.2.2
