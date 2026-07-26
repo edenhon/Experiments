@@ -1,5 +1,4 @@
-framework,runs,avg_tokens,avg_cost,avg_latency,tokens_std,cost_std,latency_std,tokens_cv,cost_cv,latency_cv
-AutoGen,25,1827.96,0.000685,28.974,145.8,5.5e-05,4.261,0.08,0.08,0.147
-CrewAI,25,2479.72,0.000929,37.009,225.66,8.5e-05,5.696,0.091,0.091,0.154
-LangGraph,25,2030.72,0.000761,29.661,156.57,5.9e-05,3.668,0.077,0.077,0.124
-OpenAI,25,1842.2,0.00069,26.502,179.26,6.7e-05,3.788,0.097,0.097,0.143
+framework,runs,avg_tokens,avg_cost,avg_latency,tokens_std,cost_std,latency_std,tokens_cv,cost_cv,latency_cv,avg_cv
+CrewAI,5,11411.8,0.00462,19.289,6268.99,0.00255,1.713,0.549,0.552,0.089,0.397
+LangGraph,5,3414.2,0.001438,19.961,741.27,0.000327,3.771,0.217,0.228,0.189,0.211
+OpenAI,5,3127.6,0.001298,17.85,262.05,0.000117,1.828,0.084,0.09,0.102,0.092

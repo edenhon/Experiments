@@ -1,5 +1,4 @@
-from crewai import Crew, Task
-from langchain_openai import ChatOpenAI
+from crewai import Task
 from dotenv import load_dotenv
 from .agents.research_agent import create_research_agent
 from .agents.analysis_agent import create_analysis_agent
@@ -7,8 +6,6 @@ from .agents.writer_agent import create_writer_agent
 from Shared.unified_metrics import UnifiedMetrics
 import time
 import os
-import tiktoken
-import pandas as pd
 
 load_dotenv(override=True)
 
@@ -18,8 +15,44 @@ research_agent = create_research_agent(llm=llm_model)
 analysis_agent = create_analysis_agent(llm=llm_model)
 writer_agent = create_writer_agent(llm=llm_model)
 
+def _get_usage_value(summary, key, default=0):
+    if summary is None:
+        return default
+    if isinstance(summary, dict):
+        return summary.get(key, default)
+    return getattr(summary, key, default)
+
+
+def _extract_usage_from_llm(llm):
+    if llm is None:
+        return None
+
+    summary = None
+    if hasattr(llm, "get_token_usage_summary"):
+        summary = llm.get_token_usage_summary()
+
+    if summary is None:
+        raw_usage = getattr(llm, "_token_usage", None)
+        if isinstance(raw_usage, dict):
+            summary = raw_usage
+
+    if summary is None:
+        return None
+
+    return {
+        "prompt_tokens": _get_usage_value(summary, "prompt_tokens", 0),
+        "completion_tokens": _get_usage_value(summary, "completion_tokens", 0),
+        "total_tokens": _get_usage_value(summary, "total_tokens", 0),
+    }
+
+
+def _record_step(metrics, step_name, latency, llm):
+    usage = _extract_usage_from_llm(llm)
+    metrics.add_step(step_name, latency, usage=usage)
+    return usage
+
+
 def run_crewai(query):
- 
     metrics = UnifiedMetrics("CrewAI", query)
 
     # ------------------------
@@ -37,7 +70,7 @@ def run_crewai(query):
     latency = time.time() - start
 
     print(f"Research output: {research_output}")
-    metrics.add_step("research", research_output, latency)
+    _record_step(metrics, "research", latency, research_agent.llm)
 
     # ------------------------
     # STEP 2: Analysis
@@ -60,7 +93,7 @@ def run_crewai(query):
     latency = time.time() - start
 
     print(f"Analysis output: {analysis_output}")
-    metrics.add_step("analysis", analysis_output, latency)
+    _record_step(metrics, "analysis", latency, analysis_agent.llm)
 
     # ------------------------
     # STEP 3: Writing
@@ -83,7 +116,7 @@ def run_crewai(query):
     latency = time.time() - start
 
     print(f"Final output: {final_output}")
-    metrics.add_step("writing", final_output, latency)
+    _record_step(metrics, "writing", latency, writer_agent.llm)
 
     return final_output, metrics
 

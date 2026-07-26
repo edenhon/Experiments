@@ -16,6 +16,18 @@ else:
 
 client = OpenAI(api_key=openai_api_key)
 
+def _extract_usage_payload(response):
+    usage = getattr(response, "usage", None)
+    if usage is None:
+        return None
+
+    return {
+        "prompt_tokens": getattr(usage, "prompt_tokens", 0),
+        "completion_tokens": getattr(usage, "completion_tokens", 0),
+        "total_tokens": getattr(usage, "total_tokens", 0),
+    }
+
+
 def run_openai_workflow(query, llm="gpt-4o-mini"):
     
     metrics = UnifiedMetrics("OpenAI", query)
@@ -35,7 +47,7 @@ def run_openai_workflow(query, llm="gpt-4o-mini"):
 
     facts = retrieval.choices[0].message.content
     print(f"Facts retrieved: {facts}")
-    metrics.add_step("research", facts, latency)
+    metrics.add_step("research", latency, usage=_extract_usage_payload(retrieval))
 
     # Step 2: Analysis
     analysis_prompt = f"""
@@ -52,7 +64,7 @@ def run_openai_workflow(query, llm="gpt-4o-mini"):
 
     insights = analysis.choices[0].message.content
     print(f"Insights generated: {insights}")
-    metrics.add_step("analysis", insights, latency)
+    metrics.add_step("analysis", latency, usage=_extract_usage_payload(analysis))
     
     # Step 3: Final Output
     final_prompt = f"""
@@ -68,7 +80,7 @@ def run_openai_workflow(query, llm="gpt-4o-mini"):
     
     print(f"Final output generated: {final.choices[0].message.content}")
     final_output = final.choices[0].message.content
-    metrics.add_step("writing", final_output, latency)
+    metrics.add_step("writing", latency, usage=_extract_usage_payload(final))
 
     return final.choices[0].message.content, metrics 
 

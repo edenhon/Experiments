@@ -1,2 +1,20 @@
 # Ignore common Python virtual environment directory names
 .venv/
+.cache/
+CrewAI/__pycache__/
+CrewAI/*.pyc
+CrewAI/agents/__pycache__/
+CrewAI/agents/*.pyc
+Shared/__pycache__/
+Shared/__pycache__/*.pyc
+Shared/*.pyc
+OpenAI/__pycache__/
+OpenAI/*.pyc
+LangGraph/nodes/__pycache__/
+LangGraph/nodes/*.pyc
+LangGraph/__pycache__/
+LangGraph/*.pyc
+AutoGen/__pycache__/
+AutoGen/*.pyc
+tests/
+tests/__pycache__/

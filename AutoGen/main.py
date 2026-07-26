@@ -50,6 +50,39 @@ def safe_message(text):
 def get_last_message(chat_result):
     return chat_result.chat_history[-1]["content"]
 
+
+def _normalize_usage(usage):
+    if not usage:
+        return None
+
+    if isinstance(usage, dict):
+        prompt_tokens = usage.get("prompt_tokens", usage.get("prompt_input_tokens", 0))
+        completion_tokens = usage.get("completion_tokens", usage.get("output_tokens", 0))
+        total_tokens = usage.get("total_tokens", (prompt_tokens or 0) + (completion_tokens or 0))
+        return {
+            "prompt_tokens": int(prompt_tokens or 0),
+            "completion_tokens": int(completion_tokens or 0),
+            "total_tokens": int(total_tokens or 0),
+        }
+
+    return None
+
+
+def _extract_usage_from_agent(agent):
+    if agent is None:
+        return None
+
+    for method_name in ("get_actual_usage", "get_total_usage"):
+        method = getattr(agent, method_name, None)
+        if callable(method):
+            usage = method()
+            normalized = _normalize_usage(usage)
+            if normalized and any(normalized.values()):
+                return normalized
+
+    return None
+
+
 # Define workflow via conversation
 def run_autogen_workflow(query):
 
@@ -71,7 +104,8 @@ def run_autogen_workflow(query):
 
     research_output = get_last_message(research_chat)
     print(f"Research output: {research_output}")
-    metrics.add_step("research", research_output, latency)
+    usage = _extract_usage_from_agent(researcher)
+    metrics.add_step("research", latency, usage=usage)
 
     # Step 2: Analysis    
     analysis_prompt = (
@@ -90,7 +124,8 @@ def run_autogen_workflow(query):
     
     analysis_output = get_last_message(analysis_chat)
     print(f"Analysis output: {analysis_output}")
-    metrics.add_step("analysis", analysis_output, latency)
+    usage = _extract_usage_from_agent(analyst)
+    metrics.add_step("analysis", latency, usage=usage)
 
     # Step 3: Final Output
     writing_prompt = (
@@ -109,8 +144,9 @@ def run_autogen_workflow(query):
 
     final_output = get_last_message(writing_chat)
     print(f"Final output: {final_output}")
-  
-    metrics.add_step("writing", final_output, latency)
+
+    usage = _extract_usage_from_agent(writer)
+    metrics.add_step("writing", latency, usage=usage)
     return final_output, metrics
 
 if __name__ == "__main__":

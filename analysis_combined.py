@@ -8,7 +8,7 @@ from sklearn.linear_model import LinearRegression
 # ==========================================
 # 1. LOAD DATA
 # ==========================================
-file_path = os.path.join(os.getcwd(), "CombinedExperimentalRuns.csv")
+file_path = os.path.join(os.getcwd(), "publication_table.csv")
 df = pd.read_csv(file_path)
 
 # Expected columns:
@@ -19,8 +19,8 @@ df = pd.read_csv(file_path)
 # avg_latency
 
 # Average coefficient of variation across the three CV metrics
-if all(col in df.columns for col in ["tokens_cv", "cost_cv", "latency_cv"]):
-    df["avg_CV"] = df[["tokens_cv", "cost_cv", "latency_cv"]].mean(axis=1)
+#if all(col in df.columns for col in ["tokens_cv", "cost_cv", "latency_cv"]):
+#    df["avg_CV"] = df[["tokens_cv", "cost_cv", "latency_cv"]].mean(axis=1)
 
 frameworks = df["framework"].unique()
 
@@ -84,9 +84,9 @@ for fw in frameworks:
         label=fw
     )
 
-plt.xlabel("Average Generated-output Token Count")
-plt.ylabel("Average Computational Cost (USD)")
-plt.title("Computational Cost vs Generated-output Token Count Across Frameworks")
+plt.xlabel("Average Token Count")
+plt.ylabel("Average Cost (USD)")
+plt.title("Cost vs Token Count Across Frameworks")
 plt.grid(True)
 plt.legend()
 plt.tight_layout()
@@ -128,8 +128,8 @@ plt.plot(
 )
 
 plt.xlabel("Average Latency (s)")
-plt.ylabel("Average Computational Cost (USD)")
-plt.title("Computational Cost vs Latency Across Frameworks")
+plt.ylabel("Average Cost (USD)")
+plt.title("Cost vs Latency Across Frameworks")
 plt.grid(True)
 plt.legend()
 plt.tight_layout()
@@ -170,7 +170,7 @@ plt.savefig("chart6_Cost_Latency_Comparison.png")
 # ==========================================
 
 # Use values from the dataframe for the 25-run rows only
-filtered_df = df[df["runs"] == 25].copy()
+filtered_df = df[df["runs"] == 5].copy()
 cv_data = {
     fw: filtered_df.loc[filtered_df["framework"] == fw, ["tokens_cv", "cost_cv", "latency_cv"]].values[0].tolist()
     for fw in filtered_df["framework"].unique()

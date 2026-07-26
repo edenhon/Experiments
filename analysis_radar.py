@@ -13,8 +13,8 @@ df = pd.read_csv("Normalized_Scores.csv")
 # =====================================================
 
 categories = [
-    "Generated-output Token",
-    "Computational Cost",
+    "Token",
+    "Cost",
     "Latency",
     "Stability",
     "Orchestration",
@@ -46,7 +46,6 @@ fig, ax = plt.subplots(
 # =====================================================
 
 colors = {
-    "AutoGen": "#1f77b4",
     "CrewAI": "#d62728",
     "LangGraph": "#2ca02c",
     "OpenAI": "#ff7f0e"

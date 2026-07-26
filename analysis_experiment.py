@@ -28,9 +28,9 @@ avg_metrics = (
     df.groupby("framework")
     .agg(
         runs=("framework", "count"),
-        tokens=("tokens", "mean"),
-        cost=("cost", "mean"),
-        latency=("latency", "mean")
+        avg_tokens=("tokens", "mean"),
+        avg_cost=("cost", "mean"),
+        avg_latency=("latency", "mean")
     )
 )
 
@@ -77,9 +77,9 @@ table = avg_metrics.merge(
 
 # Round for presentation
 table = table.round({
-    "tokens": 2,
-    "cost": 6,
-    "latency": 3,
+    "avg_tokens": 2,
+    "avg_cost": 6,
+    "avg_latency": 3,
     "tokens_std": 2,
     "cost_std": 6,
     "latency_std": 3,
@@ -100,36 +100,36 @@ table.to_csv("publication_table.csv", index=False)
 
 # Tokens
 plt.figure()
-bar_container = plt.bar(table["framework"], table["tokens"])
-plt.title("Average Generated-output Token Count by Framework")
+bar_container = plt.bar(table["framework"], table["avg_tokens"])
+plt.title("Average Token Count by Framework")
 plt.xlabel("Framework")
-plt.ylabel("Generated-output Tokens")
+plt.ylabel("Tokens")
 plt.grid(axis="y", linestyle="--", alpha=0.5)
-for bar, value in zip(bar_container, table["tokens"]):
+for bar, value in zip(bar_container, table["avg_tokens"]):
     plt.text(bar.get_x() + bar.get_width() / 2, value, f"{value:.2f}", ha="center", va="bottom")
 plt.tight_layout()
 plt.savefig("chart1_tokens_comparison.png")
 
 # Cost
 plt.figure()
-bar_container = plt.bar(table["framework"], table["cost"])
-plt.title("Average Computational Cost by Framework (USD)")
+bar_container = plt.bar(table["framework"], table["avg_cost"])
+plt.title("Average Cost by Framework (USD)")
 plt.xlabel("Framework")
-plt.ylabel("Computational Cost")
+plt.ylabel("Cost")
 plt.grid(axis="y", linestyle="--", alpha=0.5)
-for bar, value in zip(bar_container, table["cost"]):
+for bar, value in zip(bar_container, table["avg_cost"]):
     plt.text(bar.get_x() + bar.get_width() / 2, value, f"{value:.6f}", ha="center", va="bottom")
 plt.tight_layout()
 plt.savefig("chart2_cost_comparison.png")
 
 # Latency
 plt.figure()
-bar_container = plt.bar(table["framework"], table["latency"])
+bar_container = plt.bar(table["framework"], table["avg_latency"])
 plt.title("Average Latency by Framework (seconds)")
 plt.xlabel("Framework")
 plt.ylabel("Latency")
 plt.grid(axis="y", linestyle="--", alpha=0.5)
-for bar, value in zip(bar_container, table["latency"]):
+for bar, value in zip(bar_container, table["avg_latency"]):
     plt.text(bar.get_x() + bar.get_width() / 2, value, f"{value:.3f}", ha="center", va="bottom")
 plt.tight_layout()
 plt.savefig("chart3_latency_comparison.png")
@@ -142,9 +142,9 @@ plt.savefig("chart3_latency_comparison.png")
 
 df = pd.DataFrame({
     "Framework": table["framework"],
-    "tokens": table["tokens"],
-    "latency": table["latency"],
-    "cost": table["cost"],
+    "tokens": table["avg_tokens"],
+    "latency": table["avg_latency"],
+    "cost": table["avg_cost"],
 })
 
 # =====================================================
@@ -250,12 +250,12 @@ for idx in pareto:
 # 14. Axes
 # =====================================================
 
-ax.set_xlabel("Average Generated-output Token Count")
+ax.set_xlabel("Average Token Count")
 ax.set_ylabel("Average Latency (s)")
-ax.set_zlabel("Average Computational Cost (USD)")
+ax.set_zlabel("Average Cost (USD)")
 
 ax.set_title(
-    "Generated-output Token, Computational Cost, and Latency Comparison (25 Runs, 4D + Pareto)",
+    "Token, Cost, and Latency Comparison",
     fontsize=16
 )
 
@@ -270,7 +270,7 @@ cbar = plt.colorbar(
     pad=0.10
 )
 
-cbar.set_label("Normalized Computational Cost")
+cbar.set_label("Normalized Cost")
 
 plt.tight_layout()
 plt.savefig("chart4_Token_Latency_Cost_4D_Pareto.png")
@@ -283,8 +283,8 @@ plt.show()
 
 print("\n=== INTERPRETATION ===")
 
-best_latency = table.loc[table["latency"].idxmin(), "framework"]
-lowest_cost = table.loc[table["cost"].idxmin(), "framework"]
+best_latency = table.loc[table["avg_latency"].idxmin(), "framework"]
+lowest_cost = table.loc[table["avg_cost"].idxmin(), "framework"]
 
 print(f"Fastest framework: {best_latency}")
 print(f"Most cost-efficient framework: {lowest_cost}")

@@ -1,6 +1,5 @@
 import os
 import time
-import tiktoken
 import pandas as pd
 
 class UnifiedMetrics:
@@ -14,6 +13,7 @@ class UnifiedMetrics:
         self.total_latency = 0
         self.steps = []
         self.summary = []
+        self._pricing = self._get_pricing_map()
 
     def get_topics_from_file(filename="Topics.txt"):
         """
@@ -51,24 +51,35 @@ class UnifiedMetrics:
         
         return topics
 
-    def count_tokens(self, text):
-        model=os.getenv('LLM_MODEL')
-        print(model + " - Counting tokens for text of length:", len(text))
-        enc = tiktoken.encoding_for_model(model)
-        return len(enc.encode(text))
+    def _get_pricing_map(self):
+        return {
+            "gpt-4o-mini": {"input": 0.00015, "output": 0.0006},
+            "gpt-4o": {"input": 0.005, "output": 0.015},
+            "gpt-4.1-mini": {"input": 0.0004, "output": 0.0016},
+            "gpt-4.1": {"input": 0.002, "output": 0.008},
+            "gpt-4": {"input": 0.03, "output": 0.06},
+        }
 
-    def add_step(self, step_name, output, latency):
+    def _get_model_pricing(self):
+        model = os.getenv("LLM_MODEL", "gpt-4o-mini")
+        normalized = model.lower().strip()
+        for key, pricing in self._pricing.items():
+            if key in normalized:
+                return pricing
+        return self._pricing["gpt-4o-mini"]
 
-        tokens = self.count_tokens(str(output))
+    def _calculate_cost(self, prompt_tokens, completion_tokens):
+        pricing = self._get_model_pricing()
+        input_cost = (prompt_tokens / 1000) * pricing["input"]
+        output_cost = (completion_tokens / 1000) * pricing["output"]
+        return input_cost + output_cost
 
-        prompt = int(tokens * 0.5)
-        completion = int(tokens * 0.5)
-        total = tokens
+    def add_step(self, step_name, latency, usage=None):
+        prompt = int((usage or {}).get("prompt_tokens", 0) or 0)
+        completion = int((usage or {}).get("completion_tokens", 0) or 0)
+        total = int((usage or {}).get("total_tokens", prompt + completion) or 0)
 
-        # GPT-4o-mini pricing
-        input_cost = (prompt / 1000) * 0.00015
-        output_cost = (completion / 1000) * 0.0006
-        cost = input_cost + output_cost
+        cost = self._calculate_cost(prompt, completion)
 
         self.total_tokens += total
         self.prompt_tokens += prompt
@@ -80,8 +91,11 @@ class UnifiedMetrics:
             "framework": self.framework,
             "step": step_name,
             "tokens": total,
+            "prompt_tokens": prompt,
+            "completion_tokens": completion,
             "cost": cost,
-            "latency": latency
+            "latency": latency,
+            "topic": self.query
         })
 
     def report(self):
@@ -102,13 +116,59 @@ class UnifiedMetrics:
             "latency": self.total_latency
         }
 
+    def _prepare_steps_frame(self, frame):
+        desired_columns = [
+            "framework",
+            "step",
+            "Prompt tokens",
+            "completion tokens",
+            "total tokens",
+            "cost",
+            "latency",
+            "topic",
+        ]
+
+        if frame is None or frame.empty:
+            return pd.DataFrame(columns=desired_columns)
+
+        frame = frame.copy()
+        if "prompt_tokens" in frame.columns:
+            frame = frame.rename(columns={"prompt_tokens": "Prompt tokens"})
+        if "completion_tokens" in frame.columns:
+            frame = frame.rename(columns={"completion_tokens": "completion tokens"})
+        if "tokens" in frame.columns:
+            frame = frame.rename(columns={"tokens": "total tokens"})
+        if "topic" not in frame.columns:
+            frame["topic"] = None
+
+        for column in desired_columns:
+            if column not in frame.columns:
+                frame[column] = None
+
+        return frame[desired_columns]
+
     def save_steps(self):
-        df = pd.DataFrame(self.steps)
+        df = self._prepare_steps_frame(pd.DataFrame(self.steps))
 
         file_path = "steps_metrics.csv"
 
         if os.path.exists(file_path):
-            df.to_csv(file_path, mode='a', header=False, index=False)
+            try:
+                existing = pd.read_csv(file_path)
+            except Exception:
+                existing = pd.DataFrame(columns=[
+                    "framework",
+                    "step",
+                    "Prompt tokens",
+                    "completion tokens",
+                    "total tokens",
+                    "cost",
+                    "latency",
+                    "topic",
+                ])
+            existing = self._prepare_steps_frame(existing)
+            combined = pd.concat([existing, df], ignore_index=True)
+            combined.to_csv(file_path, mode='w', header=True, index=False)
         else:
             df.to_csv(file_path, mode='w', header=True, index=False)
 
@@ -119,14 +179,36 @@ class UnifiedMetrics:
             "tokens": self.total_tokens,
             "cost": self.total_cost,
             "latency": self.total_latency,
-            "query": self.query
+            "topic": self.query
         })
 
         df = pd.DataFrame(self.summary)
 
         file_path = "summary_metrics.csv"
+        desired_columns = ["framework", "step", "tokens", "cost", "latency", "topic"]
 
         if os.path.exists(file_path):
-            df.to_csv(file_path, mode='a', header=False, index=False)
+            try:
+                existing = pd.read_csv(file_path)
+            except Exception:
+                existing = pd.DataFrame(columns=desired_columns)
+
+            if "query" in existing.columns and "topic" not in existing.columns:
+                existing = existing.rename(columns={"query": "topic"})
+            if "query" in df.columns and "topic" not in df.columns:
+                df = df.rename(columns={"query": "topic"})
+
+            for column in desired_columns:
+                if column not in existing.columns:
+                    existing[column] = None
+                if column not in df.columns:
+                    df[column] = None
+
+            combined = pd.concat([existing[desired_columns], df[desired_columns]], ignore_index=True)
+            combined.to_csv(file_path, mode='w', header=True, index=False)
         else:
-            df.to_csv(file_path, mode='w', header=True, index=False)
+            df = df.copy()
+            for column in desired_columns:
+                if column not in df.columns:
+                    df[column] = None
+            df[desired_columns].to_csv(file_path, mode='w', header=True, index=False)

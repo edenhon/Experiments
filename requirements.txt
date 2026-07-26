@@ -1,6 +1,5 @@
 # Core LLM / API
 openai>=1.35.0
-tiktoken>=0.7.0
 
 # CrewAI (Role-based agents)
 crewai>=0.41.0

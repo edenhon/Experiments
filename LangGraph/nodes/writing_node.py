@@ -27,8 +27,16 @@ def writing_node(state):
     latency = time.time() - start
     
     output = response.choices[0].message.content
+    usage = getattr(response, "usage", None)
+    usage_payload = None
+    if usage is not None:
+        usage_payload = {
+            "prompt_tokens": getattr(usage, "prompt_tokens", 0),
+            "completion_tokens": getattr(usage, "completion_tokens", 0),
+            "total_tokens": getattr(usage, "total_tokens", 0),
+        }
     print(f"Writing Node Output: {output}")
-    metrics.add_step("writing", output, latency)
+    metrics.add_step("writing", latency, usage=usage_payload)
     
     return {
         "output": output,
